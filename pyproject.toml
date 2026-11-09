@@ -1,0 +1,9 @@
+[project]
+name = "quotecrawl"
+version = "1.0.0"
+description = "A polite, retrying paginated scraper that exports to CSV"
+requires-python = ">=3.9"
+dependencies = ["requests>=2.31", "beautifulsoup4>=4.12"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
