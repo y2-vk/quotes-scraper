@@ -86,3 +86,7 @@ Change `--start-url` and the selectors in `quotecrawl/crawler.py::parse_quotes`.
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+Part of my portfolio: **[7ussein-hup.github.io](https://7ussein-hup.github.io)** · all projects and their code on [GitHub](https://github.com/7ussein-hup).
